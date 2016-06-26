@@ -1,10 +1,10 @@
 # How to add multiple invitees to events using Salesforce1 mobile app
 
-We all know when Shared Activity feature is enabled in your Salesforce org, you can add multiple invitees/attendees in an Event. However currently you can only add one event invite/attendee in Salesforce1 mobile app. Users out there need this function to be available in Salesforce1 mobile, e.g. there is a Salesforce Idea https://success.salesforce.com/ideaView?id=08730000000l43cAAA
+We all know when Shared Activity feature is enabled in your Salesforce org, you can add multiple invitees/attendees in an Event. However currently you can only add one event invite/attendee in Salesforce1 mobile app. many users out there need this function to be available in Salesforce1 mobile, there is a Salesforce Idea at https://success.salesforce.com/ideaView?id=08730000000l43cAAA
 
 It is a Salesforce1 app limitation and we don't know when this feature will become available in Salesforce1. 
 
-Alternatively there are custom solutions available:
+Alternatively there are two custom solutions available:
 
 1. Visualforce page + Javascripts solution - check out this excellent article by KK Ramamoorthy's https://medium.com/salesforce-sage/how-to-add-invitees-to-events-using-salesforce1-mobile-app-6a52faafc0cb#.wfafa9hvh
 
